@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.1.7] - 29-11-2026
+
+### Changed
+- Updated development dependencies, including Vite 8.4, Vitest 5.1, jsdom 31, ESLint 10.16, typescript-eslint 8.74 and API Extractor 7.60
+- Bundles rebuilt with the newer Vite; the module's code, API and type declarations are unchanged
+- The project now uses pnpm 12, and releases are built and published on Node.js 26
+
 ## [0.1.6] - 12-10-2026
 
 ### Fixed
